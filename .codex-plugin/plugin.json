@@ -1,6 +1,6 @@
 {
   "name": "laochen-technical-ppt",
-  "version": "0.1.32",
+  "version": "0.1.33",
   "description": "Plan, write, revise and review Chinese slides with a personal template. Look for existing visuals first, search the web for gaps, and generate illustrations when neither source fits. Use titles of up to seven characters, editable objects, and native animation.",
   "author": {
     "name": "老陈"
@@ -13,6 +13,6 @@
     "developerName": "老陈",
     "category": "Productivity",
     "capabilities": [],
-    "defaultPrompt": "请使用老陈技术汇报 PPT，按我的材料和交付要求组织主线。配图先找现有素材，缺图时从我推荐的网站及其他相关来源联网找，两步都找不到合适素材时再调用生图。按实际版面选图，用短标题和自然中文讲清关键内容。"
+    "defaultPrompt": "请用老陈技术汇报 PPT 处理这份材料。配图先查现有素材，再从推荐网站和其他相关来源联网找，两处都没有合适的再调用生图。按实际版面试裁，用短标题和自然中文讲清重点。"
   }
 }

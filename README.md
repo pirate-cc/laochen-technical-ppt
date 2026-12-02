@@ -2,18 +2,20 @@
 
 面向中文学术报告、教学、产品介绍、操作培训和文化叙事。可以只写知识树或上屏文案，也可以从个人默认模板制作可编辑 PowerPoint。结果页让人一眼找到差异，原理页用能跟着算的例子讲清关系，设备页把操作对应到实际部件。新建或整体重做的讲演稿逐页编排原生动画。
 
-**当前版本 0.1.32 · 作者 老陈 · [MIT License](LICENSE)**
+**当前版本 0.1.33 · 作者 老陈 · [MIT License](LICENSE)**
 
 Chinese presentations for Codex, with a personal default template, audience-specific writing, editable figures and native slide animation.
 
 ## 能做什么
 
-- **新建或整体重做**。从整场目标安排各页，结合原始材料写出关键解释和依据，再确定投影构图与原生动态。讲演稿逐页编排服务内容的对象动画。
-- **局部修改：** 只修改指定页面、对象及必要依赖，保留无关内容、格式与动画。
-- **审阅、解释或诊断：** 默认只检查和报告；用户明确授权后才修改文件。
-- **文案、提纲或素材：** 只交付所需内容；静态、打印或阅读稿按相应用途处理。
+整套制作从材料、听众和用途开始，交付可编辑演示文稿。也可以只换一张图、改一段话、诊断一页或交付知识树。讲演稿按点击顺序展开，阅读稿直接展示完整图文。[使用入口](skills/laochen-technical-ppt/SKILL.md) · [制作实例](skills/laochen-technical-ppt/references/worked-examples.md)
 
-完整规则见 [SKILL.md](skills/laochen-technical-ppt/SKILL.md)，具体写法与协作示例见 [worked-examples.md](skills/laochen-technical-ppt/references/worked-examples.md)。
+## 0.1.33 精简制作说明
+
+主文件把重复的工作流程合为一条，从写正文一直到看成稿。配图讲清如何按实际版位试裁、去哪里补找合适原件、何时调用生图。字体、图表、原生动画和具体改稿案例按需查阅。[配图指南](skills/laochen-technical-ppt/references/asset-sources.md) · [制作手法](skills/laochen-technical-ppt/references/implementation-and-checks.md)
+
+<details>
+<summary>查看 0.1.18 至 0.1.32 的更新记录</summary>
 
 ## 0.1.32 先找好图，再按版面生图
 
@@ -126,6 +128,8 @@ Chinese presentations for Codex, with a personal default template, audience-spec
 
 具体入口见 [素材网站索引](skills/laochen-technical-ppt/references/asset-sources.md#additional-asset-libraries)。本版沿用按场景选材、图文共同修订和无模板时建立一致视觉方向的流程，保留自然中文成稿、讲演版逐页原生动态、原生可编辑要求，以及按本次用途和修改范围完成必要制作核对后直接交付的方式。Skill 只提供链接和使用方法，不打包第三方素材。
 
+</details>
+
 ## 安装到 Codex
 
 ### 方式一：让 Skill Installer 安装
@@ -135,7 +139,7 @@ Chinese presentations for Codex, with a personal default template, audience-spec
 ```text
 使用 $skill-installer 安装这个 GitHub Skill：
 https://github.com/pirate-cc/laochen-technical-ppt/tree/main/skills/laochen-technical-ppt
-请保留整个 Skill 目录，包括 agents、references 和 assets。
+请保留整个 Skill 目录，包括 agents、references、scripts 和 assets。
 ```
 
 安装后，在下一轮对话选择或调用 `$laochen-technical-ppt`；如果列表没有更新，重启 Codex 再试。
@@ -155,7 +159,7 @@ git clone https://github.com/pirate-cc/laochen-technical-ppt.git
 | 当前用户 | `~/.agents/skills/laochen-technical-ppt/` |
 | 当前项目 | `<项目根目录>/.agents/skills/laochen-technical-ppt/` |
 
-Windows 上 `~` 指你的用户目录。复制后，目标目录直接包含 `SKILL.md`、`agents/`、`references/` 和 `assets/`。如果已有同名版本，先比较并保留自己的修改。
+Windows 上 `~` 指你的用户目录。复制后，目标目录直接包含 `SKILL.md`、`agents/`、`references/`、`scripts/` 和 `assets/`。如果已有同名版本，先比较并保留自己的修改。
 
 安装位置和 Skill Installer 的官方说明：[OpenAI：Build skills](https://learn.chatgpt.com/docs/build-skills)。
 
@@ -204,11 +208,7 @@ Windows 上 `~` 指你的用户目录。复制后，目标目录直接包含 `SK
 
 ## 运行条件与能力边界
 
-本仓库提供工作流指令、参考规则和示例，不捆绑 PowerPoint 应用、PPT 生成引擎、模型服务、字体或第三方付费素材。
-
-执行制作任务的 Codex 环境需要具备合适的演示文稿工具。现有模板编辑、原生图表和原生动画是否能够完成，取决于所用工具的实际能力；Windows PowerPoint 自动化是其中一种实现方式，并非所有环境都具备。本 Skill 不会自动安装 Office，也不会把静态导出视为动画已实现。需要生图或联网素材时，使用所在环境可用的相应工具；其账号、权限、费用与素材许可由实际服务决定。
-
-示例属于教学或行为示范，不能作为新项目的实测数据、运行结果或播放验证。请提供本次任务的真实材料；要求模板保真时须有可使用的实际模板。
+制作 PPTX 需要环境中的演示文稿工具。要沿用模板，提供模板文件或设置个人默认模板。讲演稿使用能写入并播放 PowerPoint 原生对象动画的工具，例如 Windows PowerPoint 自动化。联网取图和生图使用所在环境提供的相应服务。
 
 ## 仓库结构
 
@@ -218,6 +218,7 @@ laochen-technical-ppt/
 ├── skills/laochen-technical-ppt/
 │   ├── SKILL.md                      # Skill 主规则
 │   ├── agents/openai.yaml            # 界面元数据
+│   ├── scripts/start_from_template.py # 从个人或指定模板开稿
 │   ├── assets/                       # 自制教学材料、可编辑讲义与案例
 │   └── references/
 │       ├── asset-sources.md          # 素材获取与复用规则
