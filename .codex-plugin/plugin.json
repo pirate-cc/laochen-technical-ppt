@@ -1,18 +1,18 @@
 {
   "name": "laochen-technical-ppt",
-  "version": "0.1.31",
-  "description": "Plan, write, revise and review Chinese presentations. Start with the personal default template, compose editable slides around a visible finding or mechanism, and write for the audience. Use titles of up to seven characters and native animations for live talks.",
+  "version": "0.1.32",
+  "description": "Plan, write, revise and review Chinese slides with a personal template. Look for existing visuals first, search the web for gaps, and generate illustrations when neither source fits. Use titles of up to seven characters, editable objects, and native animation.",
   "author": {
     "name": "老陈"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "老陈技术汇报PPT",
-    "shortDescription": "沿用个人汇报模板，用清楚的图和自然中文讲透重点。",
-    "longDescription": "按用途交付知识树、上屏文案、局部修订或整套 PPT。新稿可从个人默认模板开始。自拟标题不超过七个字，结果页突出可核对的差异，原理页用共同参照讲透原因，设备页引导读者找到关键部件。根据听众写出能直接讲的中文，保留原生编辑与逐页讲演动画。",
+    "shortDescription": "从个人模板开稿，先找适合上屏的图，用自然中文讲透重点。",
+    "longDescription": "按用途交付知识树、上屏文案、局部修订或整套 PPT。新稿可从个人默认模板开始。配图先找现有素材，缺图时联网查找，仍无合适素材时调用生图。自拟标题不超过七个字，结果页突出可核对的差异，原理页用共同参照讲透原因，设备页引导读者找到关键部件。根据听众写出能直接讲的中文，保留原生编辑与逐页讲演动画。",
     "developerName": "老陈",
     "category": "Productivity",
     "capabilities": [],
-    "defaultPrompt": "请使用老陈技术汇报 PPT，按我的材料和交付要求组织主线，自拟短标题，讲清图中现象能得出什么判断、对当前问题有什么用。"
+    "defaultPrompt": "请使用老陈技术汇报 PPT，按我的材料和交付要求组织主线。配图先找现有素材，缺图时从我推荐的网站及其他相关来源联网找，两步都找不到合适素材时再调用生图。按实际版面选图，用短标题和自然中文讲清关键内容。"
   }
 }

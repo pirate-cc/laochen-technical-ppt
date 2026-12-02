@@ -1,6 +1,6 @@
 ---
 name: laochen-technical-ppt
-description: "为中文学术、教学、产品、培训和文化演示组织知识树、写作上屏文案、制作或审阅 PowerPoint。新稿可直接从个人默认汇报模板开始。七字内拟题，用图和自然中文讲透关键发现、原理与用途，保留原生编辑与逐页讲演动画。"
+description: "为中文学术、教学、产品、培训和文化演示组织知识树、写作上屏文案、制作或审阅 PowerPoint。从个人模板开稿，配图先找现有素材，再联网搜寻，仍无合适素材时调用生图。七字内拟题，用自然中文讲清技术内容，保留原生编辑与逐页讲演动画。"
 ---
 
 # 老陈技术汇报 PPT
@@ -24,7 +24,7 @@ description: "为中文学术、教学、产品、培训和文化演示组织知
 2. **把篇幅给做法、证据和解释。** 结果页选一个听众在图上找得到的差异，说明比较条件、判断及其用途。原理页点出哪一步改变哪个量，用一个算例把关系讲透。课堂可先摆出让人疑惑的现象，给同行汇报可先说判断。正文用完整的句子解释关系，图旁标注负责定位，数字和单位就近可读。将影响选择的条件写在所限的结论旁，其他篇幅留给本次究竟做了什么、发生了什么。[同一材料的两种讲法](references/worked-examples.md#write-for-the-listener)
 3. **页标题不超过七个字。** 自拟页题和章名用简短、自然的词概括要点，如“四月差额最大”。结果或决策页在可见正文首句交代完整判断。教学页可用短问句开题，在本页用图、算例和正文给出答案。用户要求原样保留的正式题名沿用原文。[标题写法与计数](references/research-explanation.md#titles-and-cover-copy) · [讲者提醒与来源的位置](references/research-explanation.md#audience-facing-qualifications-and-small-text)
 4. **把最醒目的位置留给关键关系。** 沿用模板的母版、字体和边界。数据页把强调色和标注落在关键差额，原理页让可比状态共用尺度，设备页从整机位置引向相关部件。用留白把同组内容聚在一起。按中文词组、数值与单位安排换行，让读者顺着一句话就能找到图中证据。[视觉重心与中文断行](references/layout-and-style.md#compose-for-the-first-look)
-5. **让听众在图中找到依据。** 先复用合适原件。按本页任务选数据图、机制图、设备图或概念插画，明确支持哪句话、读者应看哪一处。密集图按需采用直接标名、范围强调、同号说明或局部放大。提前确定来源真实性、许可、编辑粒度与运动图层，保留来源或生成提示词。
+5. **按顺序找适合上屏的图。** 先在项目文件、旧稿和已有素材库里找。没有合适素材，就在互联网上按对象和用途找原图或可编辑素材，从用户推荐的相关网站扩展到原作者、厂商、论文附图和专业图库。两步都找不到合适素材时，调用 ImageGen 制作所需插画或示意图。把候选图放进本页构图看主体、裁切和风格。真实设备、操作和实测结果用对应原件或数据来说明，密集图按需直接标名或局部放大。[配图方法](references/asset-sources.md#choose-reuse-search-drawing-or-generation)
 6. **保留原生编辑与逐页动画。** 文字、表格、图表数据、技术图组件及连接按约定粒度编辑，照片和背景可为图像。新建或整体重做的讲演稿每页都有原生对象入场、强调或动作，简单页可一次协调入场。复杂图直接演示路径、转动、放大或真实状态切换，标识与说明同步，基准和已讲过的对象留在画面上。
 7. **看保存后的实际结果。** 缩看代表页，指出第一眼看到的图中关系。按观看尺寸查看中文断行和标注，顺口念一遍正文，修正绕口或同义复述的句子。连读开场、换章与末页。交接排查时照着末页推演各结果该查哪里。[制作核对](references/implementation-and-checks.md#minimum-production-confirmation)覆盖实际渲染、对象和原生播放，[排查示例](references/research-explanation.md#diagnostic-follow-up)给出具体写法。
 
@@ -42,7 +42,7 @@ description: "为中文学术、教学、产品、培训和文化演示组织知
 
 1. **准备底稿。** 区分指定模板、待改原稿与仅供取材的旧稿。依开头的模板顺序取得副本，从中选择合适的内容页。用本次章节、报告人和实际材料替换样例，再按确认的范围、页数或时长制作。
 2. **组织章节和逐页正文。** 完整制作由 A 读原材料和图表，在现有页计划里先串起各页的意思，再把关键观察、推理及用途写成上屏正文；图表明细按需取用。已认可的样段用来校准讲解深度和语气。学术原理讲解或跨页导读见[方法专题](references/method-talks.md)，读数、判断与中文段落见[讲解与文案](references/research-explanation.md#figure-and-adjacent-explanation)。改稿先诊断[知识、关系或显示问题](references/research-explanation.md#diagnose-the-explanation-gap)，再选[版式](references/layout-and-style.md#choose-a-layout-from-the-relationship)。
-3. **配图并制作。** 把最该看的对象放到主位，将解释它的句子放在邻近位置。素材提供了新的事实时修订正文。复用模板页和原生对象，按真实字体排版，再安排分层和讲述中的动作。
+3. **配图并制作。** 需要配图时按第 5 条依次取材。把最该看的对象放到主位，按版面裁切，将解释它的句子放在邻近位置。素材提供了新的事实时修订正文。复用模板页和原生对象，按真实字体排版，再安排分层和讲述中的动作。
 4. **保存、检查、交付。** 执行第 7 条，提供一个权威最新版、直接可用入口、实际验证和影响使用的限制。某页受阻时继续其他独立工作，不静默改变交付要求。
 
 ## Read references as needed
@@ -52,7 +52,7 @@ description: "为中文学术、教学、产品、培训和文化演示组织知
 | 逐页知识树、学术原理专题、导读与详页 | [按场景安排知识树](references/research-explanation.md#choose-the-explanation-from-the-scene)／[方法专题与示例](references/method-talks.md) |
 | 内容深度、研究论证、标题与标签位置 | [讲解与文案](references/research-explanation.md) |
 | 个人默认模板、指定模板与构图 | [开稿入口](references/template-selection.md#personal-default-template)／[视觉重心与中文断行](references/layout-and-style.md#compose-for-the-first-look) |
-| 素材复用、检索、绘制或生成 | [素材路径](references/asset-sources.md#choose-reuse-search-drawing-or-generation)；有来源缺口再查 [目录](references/source-catalog.md) |
+| 找现有素材、联网找图或生图 | [配图方法](references/asset-sources.md#choose-reuse-search-drawing-or-generation)／[联网来源举例](references/source-catalog.md) |
 | 对象、字体、图表、动画与验证 | [制作与核对](references/implementation-and-checks.md)，复杂效果查 [效果选择](references/implementation-and-checks.md#choose-the-effect-from-the-explanation) |
 | 需要具体示范 | [制作案例](references/worked-examples.md)／[研究改稿](references/research-and-revision-examples.md)／[可视案例](references/visual-cases.md)；事实用本次来源，不照搬数字与布局 |
 | 修改 Skill 或明确要求前后比较 | [修订验证](references/paired-evaluation.md)，不加入普通 PPT 制作流程 |

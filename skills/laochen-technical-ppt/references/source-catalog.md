@@ -1,6 +1,6 @@
 # Optional source catalog
 
-仅在出现对应素材或模板缺口时读取相关条目，不逐站遍历。来源类型用于定位原件，入口不是已核验素材；具体文件的现行格式、访问权限和许可按 [来源核对](asset-sources.md#license-and-provenance-check) 执行。
+联网取材时，按本页用途从用户推荐的网站和下面的相关入口开始查找，再按对象继续找合适的原作者、厂商、专业机构和其他素材库。选取实际原件时按 [来源核对](asset-sources.md#license-and-provenance-check) 确认格式、访问权限和许可。
 
 按需进入：[模板与组件](#template-and-component-sources)、[按来源类型定位](#choose-sources-by-purpose)、[常用入口](#example-starting-points)、[补充素材库](#additional-asset-libraries)、[设计与整场演讲参考](#content-methods-and-complete-talk-examples)。
 

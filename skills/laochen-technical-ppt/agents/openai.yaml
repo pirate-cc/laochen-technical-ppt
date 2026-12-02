@@ -1,4 +1,4 @@
 interface:
   display_name: "老陈技术汇报PPT"
-  short_description: "从个人汇报模板开稿，用七字短题、关键图证和自然中文讲清内容"
-  default_prompt: "请使用 $laochen-technical-ppt，沿用我的默认汇报模板和本次要求，让听众从图中找到关键依据，用自然中文讲清做法、判断和用途。"
+  short_description: "从个人模板开稿，先找适合上屏的图，用自然中文讲清技术内容"
+  default_prompt: "请使用 $laochen-technical-ppt，沿用我的默认汇报模板和本次要求。配图先找现有素材，缺图时到推荐网站及其他适用来源联网找，两步都无合适素材时再调用生图。让听众从图中找到依据，用自然中文讲清做法、判断和用途。"

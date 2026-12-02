@@ -2,7 +2,7 @@
 
 面向中文学术报告、教学、产品介绍、操作培训和文化叙事。可以只写知识树或上屏文案，也可以从个人默认模板制作可编辑 PowerPoint。结果页让人一眼找到差异，原理页用能跟着算的例子讲清关系，设备页把操作对应到实际部件。新建或整体重做的讲演稿逐页编排原生动画。
 
-**当前版本 0.1.31 · 作者 老陈 · [MIT License](LICENSE)**
+**当前版本 0.1.32 · 作者 老陈 · [MIT License](LICENSE)**
 
 Chinese presentations for Codex, with a personal default template, audience-specific writing, editable figures and native slide animation.
 
@@ -14,6 +14,12 @@ Chinese presentations for Codex, with a personal default template, audience-spec
 - **文案、提纲或素材：** 只交付所需内容；静态、打印或阅读稿按相应用途处理。
 
 完整规则见 [SKILL.md](skills/laochen-technical-ppt/SKILL.md)，具体写法与协作示例见 [worked-examples.md](skills/laochen-technical-ppt/references/worked-examples.md)。
+
+## 0.1.32 先找好图，再按版面生图
+
+配图先看现有材料、旧稿和素材库。现有素材没有合适的，再从用户推荐的网站和其他相关来源联网找原件。前两步都找不到合适素材时，调用 ImageGen 按当页构图制作插画或示意图。[配图方法](skills/laochen-technical-ppt/references/asset-sources.md#choose-reuse-search-drawing-or-generation)
+
+选图时把候选放进 PPT 的实际版位，看主体是否显眼、裁切后关键部件是否清楚、背景和色调是否融入整稿。以风机霍尔信号为例，说明怎样选整机图、放大传感器部位并添加原生标注。[选图与裁切](skills/laochen-technical-ppt/references/asset-sources.md#visual-quality-and-image-replacement)
 
 ## 0.1.31 默认模板与上屏表达
 
