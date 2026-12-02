@@ -1,10 +1,23 @@
 # Template selection by presentation needs
 
-已有模板、可直接复用的完整视觉方案和局部修改沿用原约定，不重新选型。新建或整体重做但没有模板/完整方案时，优先查看适合内容的少量可编辑模板；仅给配色、风格等方向且仍需模板时，在该方向下选型，不重选风格。明确要求原创时跳过模板检索，没有合适可用模板时按 [无模板设计](implementation-and-checks.md#working-without-a-template) 自主设计。仅审阅或文案任务不下载模板或制作 PPTX。
+## Personal default template
 
-模板选型可由主代理完成，有独立检索比较工作量时交给 [D 模板选型](collaboration.md#roles-and-reference-loading)。不同项目按本次题材、听众和内容重新判断，避免把上次使用的模板当作无条件默认；同一份稿使用统一视觉语言，构图按内容变化，不为变化而混用整套模板。
+新建或整体重做的稿子，优先使用本次点名的模板、明确要求沿用的原稿风格或已认可的完整视觉方案。否则，使用当前用户的个人默认《汇报模板》。只给出“简洁、突出数据”一类方向时，在默认模板内调整构图。明确要求原创、换模板或比较候选时才走相应分支。局部改稿沿用正在改的文稿；仅交文案、审阅意见或知识树时直接完成该项工作。
 
-选读：[来源入口](#template-and-component-sources)、[查看与选择](#inspect-and-select)、[适配与交接](#adapt-and-hand-off)。
+默认原件位于 `$CODEX_HOME/templates/laochen-technical-ppt/汇报模板.pptx`。未设置 `CODEX_HOME` 时使用当前用户主目录下的 `.codex`。这个位置独立于插件版本。可用[开稿工具](../scripts/start_from_template.py)定位原件，或将其完整复制到任务目录，从副本选页制作。在 Skill 根目录运行：
+
+```sh
+python scripts/start_from_template.py
+python scripts/start_from_template.py "output/项目汇报.pptx"
+```
+
+本次另给的 PPTX 可用 `--template "指定文件.pptx"`。POTX 等模板通过目标应用创建新演示稿。已有文件通过原应用另存到工作位置也可以。其他安装环境尚未设置个人模板时，按下文选型或按用户要求原创。本次点名的模板找不到时，先定位该原件。
+
+拿到含示例内容的模板后，看封面、代表性内容页及其母版，把要用的页面复制到工作稿。保留背景、字形、标题位置和导航外观，导航文字和当前章高亮随本稿改变。逐处核对正文、母版和版式上的单位标识、姓名、日期、页眉页脚、例图、数据和隐藏页。只保留适用于本次听众、单位及内容的对象。图表换成本次数据，目录和章节按本次讲述重排；原来有多少页与本稿的页数无关。
+
+同目录若有与当前原件配套的 `模板页索引.md`，可据此直接定位封面、正文、图表或章节原页，再按[当前内容的视觉重心](layout-and-style.md#compose-for-the-first-look)组织页面。
+
+仅在需要另选模板时查[候选来源](#template-and-component-sources)和[选型方法](#inspect-and-select)，有独立检索工作量时可交给 [D 模板选型](collaboration.md#roles-and-reference-loading)。
 
 ## Template and component sources
 

@@ -1,10 +1,10 @@
 # 老陈技术汇报 PPT
 
-面向中文学术报告、教学、产品介绍、操作培训和文化叙事。可先交逐页知识树或上屏文案，也可沿用模板制作可编辑 PowerPoint。围绕听众要弄明白的问题安排页序和详略，从图中找出真正影响判断的差异，用自然的中文讲透其中的关系。新建或整体重做的讲演稿逐页编排原生动画。
+面向中文学术报告、教学、产品介绍、操作培训和文化叙事。可以只写知识树或上屏文案，也可以从个人默认模板制作可编辑 PowerPoint。结果页让人一眼找到差异，原理页用能跟着算的例子讲清关系，设备页把操作对应到实际部件。新建或整体重做的讲演稿逐页编排原生动画。
 
-**当前版本 0.1.30 · 作者 老陈 · [MIT License](LICENSE)**
+**当前版本 0.1.31 · 作者 老陈 · [MIT License](LICENSE)**
 
-English: A reusable Chinese presentation skill for Codex, with complete body copy supported by figures, scene-based template selection and sourcing, natural copy, template preservation or coherent original design, editable objects, and native slide animation.
+Chinese presentations for Codex, with a personal default template, audience-specific writing, editable figures and native slide animation.
 
 ## 能做什么
 
@@ -14,6 +14,12 @@ English: A reusable Chinese presentation skill for Codex, with complete body cop
 - **文案、提纲或素材：** 只交付所需内容；静态、打印或阅读稿按相应用途处理。
 
 完整规则见 [SKILL.md](skills/laochen-technical-ppt/SKILL.md)，具体写法与协作示例见 [worked-examples.md](skills/laochen-technical-ppt/references/worked-examples.md)。
+
+## 0.1.31 默认模板与上屏表达
+
+新建汇报会优先采用本次指定的模板或视觉方案，其次采用本机设置的《汇报模板》。局部修订沿用待改原稿。个人模板放在插件版本目录之外，更新 Skill 后同样可用。[默认模板位置与开稿方法](skills/laochen-technical-ppt/references/template-selection.md#personal-default-template)
+
+[版式规则](skills/laochen-technical-ppt/references/layout-and-style.md#compose-for-the-first-look)根据结果、原理和设备选视觉重心，把标注放到证据旁，按中文意群安排换行。[文案规则](skills/laochen-technical-ppt/references/worked-examples.md#write-for-the-listener)区分课堂和同行汇报的开头，把方法、读数和判断写具体，只保留影响解释或决策的限定。
 
 ## 0.1.30 七字标题与图文讲解
 
@@ -149,7 +155,7 @@ Windows 上 `~` 指你的用户目录。复制后，目标目录直接包含 `SK
 
 ## 使用示例
 
-提供源材料、用途和输出位置；有模板或视觉参考时一并提供，也可允许自主设计。例如：
+提供本次材料、听众和输出位置即可使用已设置的个人默认模板。也可指定其他模板、沿用原稿或要求原创。
 
 **科研组会讲演稿**
 

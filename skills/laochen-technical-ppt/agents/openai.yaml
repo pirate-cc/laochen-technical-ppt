@@ -1,4 +1,4 @@
 interface:
   display_name: "老陈技术汇报PPT"
-  short_description: "七字内概括标题，把图中现象、判断和实际作用讲成自然的中文"
-  default_prompt: "请使用 $laochen-technical-ppt，按我的交付要求工作。自拟页题不超过七字，用正文讲清图中现象支持什么判断、对当前问题有何用处，并把各章连成一场完整的讲解。"
+  short_description: "从个人汇报模板开稿，用七字短题、关键图证和自然中文讲清内容"
+  default_prompt: "请使用 $laochen-technical-ppt，沿用我的默认汇报模板和本次要求，让听众从图中找到关键依据，用自然中文讲清做法、判断和用途。"

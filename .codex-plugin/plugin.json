@@ -1,15 +1,15 @@
 {
   "name": "laochen-technical-ppt",
-  "version": "0.1.30",
-  "description": "Plan, write, revise and review Chinese presentations, from a knowledge tree to an editable PowerPoint deck. Use concise slide titles of up to seven characters. Explain what a figure shows, the conclusion it supports, and how that conclusion is used. New or wholly remade live talks include native animation on every slide.",
+  "version": "0.1.31",
+  "description": "Plan, write, revise and review Chinese presentations. Start with the personal default template, compose editable slides around a visible finding or mechanism, and write for the audience. Use titles of up to seven characters and native animations for live talks.",
   "author": {
     "name": "老陈"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "老陈技术汇报PPT",
-    "shortDescription": "七字内概括页题，讲清图中现象、判断和实际作用。",
-    "longDescription": "按用途交付逐页知识树、上屏文案、局部修订或整套 PPT。自拟上屏标题不超过七个字。正文结合图中证据，说清现象、判断和实际作用。各章围绕听众的问题推进，决策稿开场交代处置，末页排查写清怎样区分原因。完整制作保留原生编辑和逐页讲演动画。",
+    "shortDescription": "沿用个人汇报模板，用清楚的图和自然中文讲透重点。",
+    "longDescription": "按用途交付知识树、上屏文案、局部修订或整套 PPT。新稿可从个人默认模板开始。自拟标题不超过七个字，结果页突出可核对的差异，原理页用共同参照讲透原因，设备页引导读者找到关键部件。根据听众写出能直接讲的中文，保留原生编辑与逐页讲演动画。",
     "developerName": "老陈",
     "category": "Productivity",
     "capabilities": [],
