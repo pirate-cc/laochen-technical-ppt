@@ -1,6 +1,6 @@
 # 学术方法专题与逐页知识树
 
-用于解释一个对象、一种方法或一套协同工作的处理过程。研究进展、实验结果及部分达成的结论按[研究论证](research-explanation.md#research-presentations)处理。只要树状图时直接交树，只有制作整稿时才进入排版和播放检查。
+用于讲清一个对象、一种方法或一组协同工作的步骤。用知识树安排讲解的层次，用导读和详页把步骤间传递的量讲清楚。研究进展和实验结果另见[研究论证](research-explanation.md#research-presentations)。
 
 ## Choose the subject and emphasis
 

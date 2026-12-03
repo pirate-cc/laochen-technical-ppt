@@ -38,7 +38,7 @@
 
 新建或整体重做的讲演稿，封面、章节页、内容页和结束页各有页内原生动画。局部改稿处理受影响的对象和效果，新增页按其用途制作。静态、打印和阅读页直接展示完整信息。
 
-按讲解顺序安排点击。方法链先给来源，下一次点击让下游步骤、入箭头和对应句子一起出现。数据页先给坐标、单位和工况，再同步显示区间标记与解释，留住下一步要用的参照。纯文字页可以按完整意思出现或强调。拆分素材前先明确移动对象、固定参照、转轴和起止状态。[连续方法链](research-explanation.md#cumulative-method-chain) · [复杂图证定位](research-explanation.md#locating-evidence-during-explanation)
+构图时先把起点和终态排在同一个画面里。首个可读状态给足定位信息，讲到哪一层，点击就把注意力移到那一层。方法链先给来源，再让下游步骤、入箭头和对应句子一起出现。数据页先给坐标、单位和工况，再出现区间标记与解释。最后一次点击停在本页要带走的关系上。纯文字页按完整意思出现或强调。要运动的部件、固定参照、转轴和起止位置在取材时就分好。[连续方法链](research-explanation.md#cumulative-method-chain) · [图中定位](research-explanation.md#locating-evidence-during-explanation)
 
 ## Native animation
 
@@ -69,23 +69,6 @@
 
 分发、教学和阅读稿使用有意义的页题、顺着论述的阅读顺序和简明的替代文字，纯装饰对象标为装饰。类别除颜色外再用文字、线型或形状区分。尤其要看照片上的字、细线和选中状态。可参考 WCAG 对比度，普通文字 4.5∶1，大字及必要图形通常 3∶1，并按实际投影尺寸检查。需要无障碍审阅时使用目标应用的检查器并查看实际页面。[PowerPoint 无障碍](https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities) · [阅读顺序与分组](https://support.microsoft.com/en-us/powerpoint/make-slides-easier-to-read-by-using-the-reading-order-pane) · [WCAG 文字](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum) · [WCAG 图形](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast)
 
-## When to use checks
-
-整稿看全稿，局部修改看相关页及被工具重写的共用资源。审阅给出具体位置、依据和改法，任务包含修复时验证改动处。按交付用途选择下面的操作。
-
-## Minimum production confirmation
-
-| 打开保存稿后做什么 | 看哪些细节 |
-| --- | --- |
-| 顺着页序读 | 依据演示文稿的页序和文件关系确认页数与顺序。连读首张内容页、章末与下章开头、末页，听一遍判断和转折。交接排查的末页要能用实际记录区分查向。[排查与复测](research-explanation.md#diagnostic-follow-up) |
-| 按实际观看尺寸渲染 | 看裁切后主体和标注是否清楚，中文是否断在词中间，数字与单位是否分家。用图中一处证据印证可见正文里的判断。 |
-| 检查可编辑内容与依赖 | 打开相关文字、表格或图表数据，核对原数、工作簿、引用、所需字体和嵌入媒体。约定试改或离线使用时，在副本中实际改值或离线打开。 |
-| 播放讲演页 | 按点击从入场走到终态，留意中间一步有无遮挡、缺参照或图文错拍。新建或重做讲演稿覆盖每页，局部修改覆盖受影响的序列。 |
-
-### Check status and exceptions
-
-交付时说清实际看过什么。只能检查效果配置、缺少播放环境时，指出待核实的页面和效果。用户明确接手某项检查时，沿用约定分工。
-
 ## Delivery and optional review
 
-交一份约定位置的最新版及所需源文件，注明影响使用的字体或媒体依赖。另有 PDF、跨应用测试或离线使用要求时，再打开相应交付物验证。
+在约定位置交付可继续编辑的演示文稿和所需源文件。用户要求审阅现稿时，沿指定页、对象或播放动作给出有位置、有依据的具体改法。

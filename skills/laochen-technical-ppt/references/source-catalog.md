@@ -1,12 +1,12 @@
 # Optional source catalog
 
-联网取材时，按本页用途从用户推荐的网站和下面的相关入口开始查找，再按对象继续找合适的原作者、厂商、专业机构和其他素材库。选取实际原件时按 [来源核对](asset-sources.md#license-and-provenance-check) 确认格式、访问权限和许可。
+需要联网取材时，从图位反推对象、视角和格式。可用用户推荐的网站，也可直接到原作者、厂商、专业机构或其他图库找原件。下载时查看所选条目的格式和使用条件。[许可与署名](asset-sources.md#license-and-provenance-check)
 
 按需进入：[模板与组件](#template-and-component-sources)、[按来源类型定位](#choose-sources-by-purpose)、[常用入口](#example-starting-points)、[补充素材库](#additional-asset-libraries)、[设计与整场演讲参考](#content-methods-and-complete-talk-examples)。
 
 ## Template and component sources
 
-以下为按用途选择的入口，不是必访清单。成套模板用于整份演示的统一设计，组件库用于补足某种关系图或内容页；参考画面本身不代表已取得可编辑原件。官方入口核查于 2026-11-09，格式、访问和使用条件仍以所选条目的实际状态为准。
+另选整套设计时，从模板库看封面与代表性内容页。只需补一页关系图时，可直接选用能编辑的组件，套用本稿的字体和色彩。以下入口整理于 2026-11-09。
 
 | 来源 | 可按本次需求寻找的内容 | 获取与使用时核对 |
 | --- | --- | --- |
@@ -21,7 +21,7 @@
 
 ## Choose sources by purpose
 
-Discover sources from who creates, holds, or publishes the needed material. A topic absent from this reference is not a source gap by itself. Identify the actual object, work, process, place, or dataset and a likely responsible author/organization; locate its primary page, catalogue, documentation, or repository, then follow the relevant original asset and its terms. Prefer a source appropriate to the visual's job over a familiar website with an adjacent topic.
+按谁创作、持有或发布这份材料来选入口。设备从型号追到厂商手册，研究图从图号追到论文原图及数据，作品从作者或藏品编号追到馆藏条目。
 
 | Material needed | How to discover its source | Check on the selected item |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Discover sources from who creates, holds, or publishes the needed material. A to
 
 ### Example starting points
 
-Use these only when their content fits the need. They illustrate source types, not prescribed subject matter, mandatory stops, or a limit on discovery.
+下列入口按常见素材类型排列，取用时直接找与本页主体和画幅相符的条目。
 
 | Relevant need | Optional examples | Reuse detail |
 | --- | --- | --- |
@@ -63,11 +63,11 @@ Use these only when their content fits the need. They illustrate source types, n
 
 选用时将对象名、动作或状态、视角/格式要求代入 [检索方法](asset-sources.md#search-and-inspect)，查看实际条目与原件后再定稿。目录只提供候选入口，不能依据名称就认定图像合适或许可已经核验；遇到访问限制，尝试适当的官方入口或其他来源，不把无法查看的候选标为已选定。
 
-格式选择服从 [可编辑性与动态要求](implementation-and-checks.md#template-and-object-editing)：SVG 的矢量性质不保证逐部件编辑，PPTX 后缀不保证数据与效果完整，三维模型也不等于可编辑机械结构。GIF/MP4 和网页动画可以承担约定的媒体说明，要求的原生对象动作仍按 [效果关系](implementation-and-checks.md#choose-the-effect-from-the-explanation) 实现。只保存实际使用的原件、必要图层/数据和来源记录。
+按后续编辑方式取文件。要改图表数值就取数据与图表源件，要单独运动就取可分层的部件，连续过程可按约定嵌入 GIF 或视频。PPT 中的标注和需要直接修改的动作保留为原生对象。[对象编辑](implementation-and-checks.md#template-and-object-editing) · [动画选择](implementation-and-checks.md#choose-the-effect-from-the-explanation)
 
 ## Content methods and complete-talk examples
 
-Choose a relevant entry for the current design or explanation question; do not reread every site for each deck. Suitable supplied material needs no extra search. Learn the choice behind an example within the approved template and factual scope, then use the shared [adaptation method](asset-sources.md#adapt-design-references).
+按当前要解决的表现问题挑参考。看连续页面如何移动视线、图表如何突出比较，或界面如何从触发过渡到反馈，再用本次材料和模板重排。[参考作品的用法](asset-sources.md#adapt-design-references)
 
 | Needed reference | Starting point | What to adapt |
 | --- | --- | --- |
@@ -84,4 +84,4 @@ Choose a relevant entry for the current design or explanation question; do not r
 | Complete templates for a new deck, or layout examples for an existing gap | [Template sources and selection](template-selection.md#template-and-component-sources), including SlidesCarnival and other scene-appropriate sources | Inspect representative content pages as well as the cover. Select a coherent complete template for a new deck when appropriate; local revisions retain their established visual language. Do not fill placeholders with invented content. Check the selected file and included assets' permissions separately. |
 | Native-object implementation in a suitable backend | [PptxGenJS official repository](https://github.com/gitbrent/PptxGenJS) and its linked documentation | Consult for the active authoring operation when applicable; it is not a required installation or tool switch. A README feature list does not verify arbitrary template import, native animation, or cross-application behavior. |
 
-Some full archives, filters, or recordings require membership; check access for the selected item. If it is unavailable, use an accessible example, an appropriate original public source, or suitable existing material. Reference lookup does not by itself authorize subscriptions or require installing another tool. For technical claims, return to the original paper, data, or author documentation. For direct reuse, apply the [license and provenance rules](asset-sources.md#license-and-provenance-check). Stop when the current reference need is met.
+技术结论以原论文、数据或作者文档为据。复用作品时按所选条目的条件保留署名。[来源与许可](asset-sources.md#license-and-provenance-check)

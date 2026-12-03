@@ -2,7 +2,7 @@
 
 面向中文学术报告、教学、产品介绍、操作培训和文化叙事。可以只写知识树或上屏文案，也可以从个人默认模板制作可编辑 PowerPoint。结果页让人一眼找到差异，原理页让听众跟着本次材料算出关键结果，设备页把操作对应到实际部件。新建或整体重做的讲演稿逐页编排原生动画。
 
-**当前版本 0.1.34 · 作者 老陈 · [MIT License](LICENSE)**
+**当前版本 0.1.35 · 作者 老陈 · [MIT License](LICENSE)**
 
 Chinese presentations for Codex, with a personal default template, audience-specific writing, editable figures and native slide animation.
 
@@ -10,12 +10,16 @@ Chinese presentations for Codex, with a personal default template, audience-spec
 
 整套制作从材料、听众和用途开始，交付可编辑演示文稿。也可以只换一张图、改一段话、诊断一页或交付知识树。讲演稿按点击顺序展开，阅读稿直接展示完整图文。[使用入口](skills/laochen-technical-ppt/SKILL.md)
 
-## 0.1.34 保留模板，移除案例
+## 0.1.35 从内容页开始构图
 
-已移除随 Skill 附带的案例 PPT、渲染图及相关说明。整稿以本次指定或个人默认模板开稿，按项目原件、互联网、图像生成的顺序补图。[个人默认模板与开稿](skills/laochen-technical-ppt/references/template-selection.md#personal-default-template) · [配图指南](skills/laochen-technical-ppt/references/asset-sources.md#choose-reuse-search-drawing-or-generation)
+用本次正文和图表在模板里先排一张内容页，定下听众第一眼看的对象、文字位置和取图需要的画幅。内容齐的页直接进入制作，后续同组页面沿用标题位置、共同标尺和标注方式。讲到局部或差异时，用取景、强调色或一次点击接着往下讲。[页面构图与衔接](skills/laochen-technical-ppt/references/layout-and-style.md#carry-the-view-across-slides) · [文案、素材和制作的交接](skills/laochen-technical-ppt/references/collaboration.md#sequence-and-file-ownership)
 
 <details>
 <summary>查看以往版本的功能更新</summary>
+
+## 0.1.34 保留模板，移除案例
+
+已移除随 Skill 附带的案例 PPT、渲染图及相关说明。整稿以本次指定或个人默认模板开稿，按项目原件、互联网、图像生成的顺序补图。[个人默认模板与开稿](skills/laochen-technical-ppt/references/template-selection.md#personal-default-template) · [配图指南](skills/laochen-technical-ppt/references/asset-sources.md#choose-reuse-search-drawing-or-generation)
 
 ## 0.1.33 精简制作说明
 
@@ -38,13 +42,13 @@ Chinese presentations for Codex, with a personal default template, audience-spec
 - 决策汇报开场交代各对象的处置和范围。多章节报告沿前一章得到的认识往下讲，最后回到开场要解决的问题。[整场组织](skills/laochen-technical-ppt/references/research-explanation.md#choose-the-explanation-from-the-scene)
 - 自拟页题和章名不超过七个非空白字符，完整判断写进可见正文。图文顺着“图中看见什么、据此明白什么、对当前问题有什么用”展开，机制页说明具体哪一步因此改变。删去报完数便结束、例行强调“仍需验证”的句子。[标题](skills/laochen-technical-ppt/references/research-explanation.md#titles-and-cover-copy) · [图文对应](skills/laochen-technical-ppt/references/research-explanation.md#figure-and-adjacent-explanation)
 - 排查方案写明要取哪些记录、凭什么区分可能原因。[排查与复测](skills/laochen-technical-ppt/references/research-explanation.md#diagnostic-follow-up)
-- [长篇比较](skills/laochen-technical-ppt/references/paired-evaluation.md#skill-revision-checks)在匿名成稿上检查开场、章间承接和末页的可执行性。
+- 长篇比较从匿名成稿的开场、章间承接和末页行动观察差异。[修订比较](docs/paired-evaluation.md#skill-revision-checks)
 
 ## 0.1.29 从图中证据到判断，让讲解逐页推进
 
 - 写正文时把关键差异放回听众正在考虑的问题，分别核对图、记录或公式各能说明什么。
 - 把相邻几页连起来讲，再展开完整正文。让听众知道后一步会怎样使用前一步的结果。[章节导读与详页](skills/laochen-technical-ppt/references/method-talks.md#connect-an-overview-to-its-detail-slides)
-- [制作核对](skills/laochen-technical-ppt/references/implementation-and-checks.md#minimum-production-confirmation)检查关键证据和真实转折，[修订比较](skills/laochen-technical-ppt/references/paired-evaluation.md#skill-revision-checks)要求从匿名成稿指出改善与仍拗口的原句。
+- 当时的修订比较记录了关键证据、章节转折与需要改写的原句。[修订比较](docs/paired-evaluation.md#skill-revision-checks)
 
 ## 0.1.28 学术方法专题与跨页讲解
 
@@ -60,7 +64,7 @@ Chinese presentations for Codex, with a personal default template, audience-spec
 - 版式支持连贯段落、完整步骤、结果分析配证据图表及纯文字页；模板选型检查必要正文是否有可读空间，不用图文面积配额决定质量。
 - 完整制作默认由专门 A 内容子代理决定整稿主线、每页要演示什么并写出完整正文，C 制作子代理据此制作；B 提供支持材料、D 选模板，按实际需要加入。A 回看成稿，主代理统一整合；局部修改不自动扩成全流程，不新增用户审批。
 - 正文优先讲实际做法、原理、观察与判断；计划写具体行动，结果直接说明指标和差距，减少反复“尚未”“不代表”等防御性清单，必要条件仍就近说明。
-- 制作检查先读保存后的正文，再核对配图如何支持。[修订验证](skills/laochen-technical-ppt/references/paired-evaluation.md)
+- 制作检查先读保存后的正文，再核对配图如何支持。[修订验证](docs/paired-evaluation.md)
 - 原生可编辑、讲演版逐页原生动画、自然标题、局部修改边界和按影响范围复验的要求继续保留。
 
 ## 0.1.26 规则精简
@@ -73,7 +77,7 @@ Chinese presentations for Codex, with a personal default template, audience-spec
 ## 0.1.25 内容驱动版式与同输入出片比较
 
 - 增加 [版式选择与稿内参数](skills/laochen-technical-ppt/references/layout-and-style.md)：从比较、路径、整体局部、公式和数据关系选构图，按实际拥挤原因调整，复用本稿字体层级、间距、颜色含义和标注样式。
-- 增加 [同输入出片验证](skills/laochen-technical-ppt/references/paired-evaluation.md)：冻结旧版和输入，独立制作、实际渲染与相关播放检查，记录改善、退步及适用范围。
+- 用相同输入比较旧版和新版，记录实际渲染和播放的差异与适用范围。[同输入出片验证](docs/paired-evaluation.md)
 - 原有内容深度、中文表达、模板保留、可编辑性、局部修改边界和逐页原生动态要求保持不变；不新增默认审批或普通制作任务的跨场景测试。
 
 ## 0.1.24 自然具体的页面标题
@@ -185,10 +189,10 @@ laochen-technical-ppt/
 │       ├── template-selection.md     # 已有模板与新稿选型
 │       ├── layout-and-style.md       # 内容关系与稿内视觉参数
 │       ├── method-talks.md           # 学术方法专题与逐页知识树
-│       ├── paired-evaluation.md      # Skill 修订验证
 │       ├── collaboration.md          # 按需协作与单稿写入
 │       ├── implementation-and-checks.md
 │       └── research-explanation.md   # 讲解逻辑与中文成稿
+├── docs/paired-evaluation.md         # 仓库维护文档
 ├── LICENSE
 └── README.md
 ```
